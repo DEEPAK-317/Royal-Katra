@@ -1,0 +1,197 @@
+.list-page {
+  max-width: 1000px;
+}
+
+.list-filters {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 20px;
+  padding: 16px;
+}
+
+.search-input {
+  max-width: 300px;
+}
+
+.filter-select {
+  max-width: 200px;
+}
+
+.item-count {
+  margin-left: auto;
+  font-size: 13px;
+  color: var(--text-muted);
+  padding: 4px 12px;
+  background: rgba(212, 175, 55, 0.1);
+  border-radius: 12px;
+}
+
+.list-table-wrapper {
+  overflow-x: auto;
+  padding: 0;
+}
+
+.list-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.list-table th {
+  text-align: left;
+  padding: 14px 16px;
+  font-size: 12px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-bottom: 1px solid var(--border);
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.list-table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  font-size: 14px;
+  vertical-align: middle;
+}
+
+.list-table tr:hover td {
+  background: rgba(212, 175, 55, 0.03);
+}
+
+.table-img {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+}
+
+.table-name {
+  font-weight: 500;
+  color: var(--text-white);
+  font-size: 14px;
+}
+
+.table-name-hi {
+  font-size: 11px;
+  color: var(--text-muted);
+  font-family: 'Noto Sans Devanagari', sans-serif;
+}
+
+.category-badge {
+  padding: 3px 10px;
+  background: rgba(212, 175, 55, 0.1);
+  border: 1px solid rgba(212, 175, 55, 0.2);
+  border-radius: 12px;
+  font-size: 11px;
+  color: var(--gold);
+  text-transform: capitalize;
+}
+
+.table-price {
+  font-weight: 700;
+  color: var(--gold);
+  font-size: 16px;
+}
+
+.badge-veg, .badge-nonveg {
+  font-size: 11px;
+  padding: 3px 8px;
+  border-radius: 10px;
+}
+
+.badge-veg {
+  background: rgba(27, 94, 32, 0.15);
+  color: #4caf50;
+}
+
+.badge-nonveg {
+  background: rgba(183, 28, 28, 0.15);
+  color: #ef5350;
+}
+
+.table-actions {
+  display: flex;
+  gap: 6px;
+}
+
+.action-btn {
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.edit-btn {
+  background: rgba(212, 175, 55, 0.1);
+}
+
+.edit-btn:hover {
+  background: rgba(212, 175, 55, 0.25);
+}
+
+.delete-btn {
+  background: rgba(231, 76, 60, 0.1);
+}
+
+.delete-btn:hover {
+  background: rgba(231, 76, 60, 0.25);
+}
+
+.empty-state {
+  text-align: center;
+  padding: 40px;
+  color: var(--text-muted);
+}
+
+/* Edit Modal */
+.edit-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+.edit-modal {
+  width: 100%;
+  max-width: 480px;
+  padding: 30px;
+}
+
+.edit-modal h2 {
+  font-size: 18px;
+  margin-bottom: 20px;
+  color: var(--gold);
+}
+
+.edit-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+  .list-filters {
+    flex-direction: column;
+  }
+
+  .search-input,
+  .filter-select {
+    max-width: 100%;
+  }
+
+  .item-count {
+    margin-left: 0;
+  }
+}
